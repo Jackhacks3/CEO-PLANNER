@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Star — CEO Personal OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+
+  <div class="layout">
+    <nav class="sidebar">
+      <div class="sidebar-header">
+        <h1>CEO Personal OS</h1>
+        <p>Clarity, not complexity</p>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Start Here</div>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="north-star.html" class="active">North Star</a></li>
+          <li><a href="principles.html">Principles</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Frameworks</div>
+        <ul>
+          <li><a href="frameworks/annual-review.html">Annual Review</a></li>
+          <li><a href="frameworks/vivid-vision.html">Vivid Vision</a></li>
+          <li><a href="frameworks/ideal-life-costing.html">Ideal Life Costing</a></li>
+          <li><a href="frameworks/life-map.html">Life Map</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Interviews</div>
+        <ul>
+          <li><a href="interviews/past-year.html">Past Year Reflection</a></li>
+          <li><a href="interviews/identity-values.html">Identity & Values</a></li>
+          <li><a href="interviews/future-self.html">Future Self</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Reviews</div>
+        <ul>
+          <li><a href="reviews/daily.html">Daily Check-In</a></li>
+          <li><a href="reviews/weekly.html">Weekly Review</a></li>
+          <li><a href="reviews/quarterly.html">Quarterly Review</a></li>
+          <li><a href="reviews/annual.html">Annual Review</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Goals</div>
+        <ul>
+          <li><a href="goals/1-year.html">1-Year Goals</a></li>
+          <li><a href="goals/3-year.html">3-Year Vision</a></li>
+          <li><a href="goals/10-year.html">10-Year Direction</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">System</div>
+        <ul>
+          <li><a href="memory.html">Memory</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="main">
+      <div class="content">
+        <div class="page-header">
+          <h1>North Star</h1>
+          <p class="lead">This is your compass. When everything feels urgent, return here. When you've lost the thread, return here. This document answers one question: <strong>What matters most right now?</strong></p>
+        </div>
+
+        <div class="callout callout-info">
+          <p style="margin: 0;">Update this whenever your context changes significantly — new role, new season, new priorities.</p>
+        </div>
+
+        <h2>Current Season of Life</h2>
+
+        <h4>I am in the season of:</h4>
+        <ul class="checklist">
+          <li><strong>Building</strong> — Creating something new, high intensity, growth mode</li>
+          <li><strong>Scaling</strong> — Systems and people, less doing more leading</li>
+          <li><strong>Consolidating</strong> — Protecting gains, optimizing what works</li>
+          <li><strong>Transitioning</strong> — Ending one chapter, beginning another</li>
+          <li><strong>Recovering</strong> — Healing, resting, rebuilding capacity</li>
+          <li><strong>Exploring</strong> — Searching for what's next, open to possibilities</li>
+        </ul>
+
+        <h4>This season started:</h4>
+        <textarea class="input-field" data-save-key="north-star-season-start" placeholder="Date or approximate time..."></textarea>
+
+        <h4>This season will likely end:</h4>
+        <textarea class="input-field" data-save-key="north-star-season-end" placeholder="Estimate or 'when X happens'..."></textarea>
+
+        <h4>What this season requires of me:</h4>
+        <textarea class="input-field" data-save-key="north-star-season-requires" placeholder="Write 2-3 sentences about what this season demands..."></textarea>
+
+        <hr>
+
+        <h2>The One Thing</h2>
+        <p>If I could only accomplish ONE meaningful thing in the next 12 months, it would be:</p>
+        <textarea class="input-field" data-save-key="north-star-one-thing" placeholder="Your one thing..." style="font-size: 1.1rem; font-weight: 500;"></textarea>
+
+        <h4>Why this matters:</h4>
+        <textarea class="input-field" data-save-key="north-star-one-thing-why" placeholder="Explain in 2-3 sentences why this is the thing that would make everything else easier or unnecessary..."></textarea>
+
+        <hr>
+
+        <h2>Current Role</h2>
+
+        <h4>Company/Organization:</h4>
+        <input type="text" class="input-field" data-save-key="north-star-company" placeholder="Your company...">
+
+        <h4>Title:</h4>
+        <input type="text" class="input-field" data-save-key="north-star-title" placeholder="Your role...">
+
+        <h4>My core responsibility in one sentence:</h4>
+        <textarea class="input-field" data-save-key="north-star-responsibility" placeholder="What you are actually accountable for — not your job description, your real job..."></textarea>
+
+        <h4>The 3 things only I can do:</h4>
+        <textarea class="input-field" data-save-key="north-star-only-i-1" placeholder="1. Unique contribution..."></textarea>
+        <textarea class="input-field" data-save-key="north-star-only-i-2" placeholder="2. Unique contribution..."></textarea>
+        <textarea class="input-field" data-save-key="north-star-only-i-3" placeholder="3. Unique contribution..."></textarea>
+
+        <h4>What I should stop doing but haven't:</h4>
+        <textarea class="input-field" data-save-key="north-star-stop-doing" placeholder="Be honest — what are you holding onto that someone else should own?"></textarea>
+
+        <hr>
+
+        <h2>Current Priorities</h2>
+        <p>These are the 3-5 priorities that deserve your best energy right now. Everything else is secondary.</p>
+
+        <div class="card">
+          <h3>Priority 1</h3>
+          <input type="text" class="input-field" data-save-key="north-star-p1-name" placeholder="Priority name...">
+          <h4>Why it matters:</h4>
+          <textarea class="input-field" data-save-key="north-star-p1-why" placeholder="1 sentence..."></textarea>
+          <h4>What success looks like:</h4>
+          <textarea class="input-field" data-save-key="north-star-p1-success" placeholder="Specific outcome..."></textarea>
+          <h4>Current status:</h4>
+          <ul class="checklist">
+            <li>On track</li>
+            <li>Needs attention</li>
+            <li>At risk</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Priority 2</h3>
+          <input type="text" class="input-field" data-save-key="north-star-p2-name" placeholder="Priority name...">
+          <h4>Why it matters:</h4>
+          <textarea class="input-field" data-save-key="north-star-p2-why" placeholder="1 sentence..."></textarea>
+          <h4>What success looks like:</h4>
+          <textarea class="input-field" data-save-key="north-star-p2-success" placeholder="Specific outcome..."></textarea>
+        </div>
+
+        <div class="card">
+          <h3>Priority 3</h3>
+          <input type="text" class="input-field" data-save-key="north-star-p3-name" placeholder="Priority name...">
+          <h4>Why it matters:</h4>
+          <textarea class="input-field" data-save-key="north-star-p3-why" placeholder="1 sentence..."></textarea>
+          <h4>What success looks like:</h4>
+          <textarea class="input-field" data-save-key="north-star-p3-success" placeholder="Specific outcome..."></textarea>
+        </div>
+
+        <hr>
+
+        <h2>What I'm Saying No To</h2>
+        <p>Clarity about what you're NOT doing is as important as clarity about what you are.</p>
+        <textarea class="input-field" data-save-key="north-star-saying-no" placeholder="1. Thing you're saying no to&#10;2. Thing you're saying no to&#10;3. Thing you're saying no to..." style="min-height: 120px;"></textarea>
+
+        <hr>
+
+        <h2>Current Constraints</h2>
+        <p>Every season has constraints. Name them honestly.</p>
+
+        <h4>Time:</h4>
+        <textarea class="input-field" data-save-key="north-star-constraint-time" placeholder="How much discretionary time do you actually have?"></textarea>
+
+        <h4>Energy:</h4>
+        <textarea class="input-field" data-save-key="north-star-constraint-energy" placeholder="What's your current capacity? Full tank, half tank, running on fumes?"></textarea>
+
+        <h4>Resources:</h4>
+        <textarea class="input-field" data-save-key="north-star-constraint-resources" placeholder="What limitations exist — financial, human, technological?"></textarea>
+
+        <hr>
+
+        <h2>My Current Mantra</h2>
+        <p>A single phrase or sentence to return to when you lose focus:</p>
+        <input type="text" class="input-field" data-save-key="north-star-mantra" placeholder="Your mantra..." style="font-size: 1.2rem; text-align: center; font-style: italic;">
+
+        <div class="callout callout-info">
+          <div class="callout-title">Examples</div>
+          <ul style="margin-bottom: 0;">
+            <li>"Less but better."</li>
+            <li>"What would this look like if it were easy?"</li>
+            <li>"Protect the asset."</li>
+            <li>"The main thing is to keep the main thing the main thing."</li>
+          </ul>
+        </div>
+
+        <hr>
+
+        <h2>How I Know I'm Off Track</h2>
+        <p>Warning signs that you've drifted from your North Star:</p>
+        <ul class="checklist">
+          <li>I can't remember my priorities without checking this document</li>
+          <li>I'm saying yes to things out of guilt or obligation</li>
+          <li>I feel busy but not effective</li>
+          <li>I'm avoiding the hard thing by doing many easy things</li>
+          <li>I'm more reactive than proactive</li>
+          <li>I'm neglecting health, relationships, or rest</li>
+          <li>I feel resentment building</li>
+        </ul>
+
+        <blockquote>
+          <p>When you notice these signs, pause and return here.</p>
+        </blockquote>
+
+        <hr>
+
+        <h2>Quick Reset Protocol</h2>
+        <p>When you feel overwhelmed or lost:</p>
+        <ol>
+          <li><strong>Stop.</strong> Step away from the screen. Take 5 breaths.</li>
+          <li><strong>Read.</strong> Review this North Star document.</li>
+          <li><strong>Ask.</strong> "What is the ONE thing that matters most today?"</li>
+          <li><strong>Act.</strong> Do that one thing before anything else.</li>
+          <li><strong>Release.</strong> Let go of everything else until the one thing is done.</li>
+        </ol>
+
+        <hr>
+
+        <p class="page-meta">Last updated: <input type="text" class="input-field" data-save-key="north-star-updated" placeholder="Date..." style="display: inline; width: 200px; margin: 0;"></p>
+      </div>
+    </main>
+  </div>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="../js/main.js"></script>
+</body>
+</html>

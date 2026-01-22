@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quarterly Review — CEO Personal OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+
+  <div class="layout">
+    <nav class="sidebar">
+      <div class="sidebar-header">
+        <h1>CEO Personal OS</h1>
+        <p>Clarity, not complexity</p>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Start Here</div>
+        <ul>
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../north-star.html">North Star</a></li>
+          <li><a href="../principles.html">Principles</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Frameworks</div>
+        <ul>
+          <li><a href="../frameworks/annual-review.html">Annual Review</a></li>
+          <li><a href="../frameworks/vivid-vision.html">Vivid Vision</a></li>
+          <li><a href="../frameworks/ideal-life-costing.html">Ideal Life Costing</a></li>
+          <li><a href="../frameworks/life-map.html">Life Map</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Interviews</div>
+        <ul>
+          <li><a href="../interviews/past-year.html">Past Year Reflection</a></li>
+          <li><a href="../interviews/identity-values.html">Identity & Values</a></li>
+          <li><a href="../interviews/future-self.html">Future Self</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Reviews</div>
+        <ul>
+          <li><a href="daily.html">Daily Check-In</a></li>
+          <li><a href="weekly.html">Weekly Review</a></li>
+          <li><a href="quarterly.html" class="active">Quarterly Review</a></li>
+          <li><a href="annual.html">Annual Review</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Goals</div>
+        <ul>
+          <li><a href="../goals/1-year.html">1-Year Goals</a></li>
+          <li><a href="../goals/3-year.html">3-Year Vision</a></li>
+          <li><a href="../goals/10-year.html">10-Year Direction</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">System</div>
+        <ul>
+          <li><a href="../memory.html">Memory</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="main">
+      <div class="content">
+        <div class="page-header">
+          <h1>Quarterly Review</h1>
+          <p class="lead">This is where you catch drift before it becomes regret. Evaluate goal progress, detect misalignment, analyze energy versus output, and guide course correction.</p>
+          <p><span class="badge badge-time">2 hours</span> <span class="badge">End of quarter</span></p>
+        </div>
+
+        <div class="card" style="text-align: center; margin-bottom: 2rem;">
+          <p style="margin: 0;"><strong>Quarter:</strong> <input type="text" class="input-field" data-save-key="qr-quarter" placeholder="e.g., 2025-Q1" style="display: inline; width: 150px; margin: 0;"></p>
+        </div>
+
+        <h2>Part 1: The Overview</h2>
+
+        <h3>How would you describe this quarter in one sentence?</h3>
+        <input type="text" class="input-field" data-save-key="qr-one-sentence" placeholder="This quarter was..." style="font-style: italic;">
+
+        <h3>What were the 3 most significant things that happened?</h3>
+        <p>Not just work — consider all areas of life.</p>
+        <textarea class="input-field" data-save-key="qr-significant" placeholder="1. &#10;2. &#10;3. " style="min-height: 120px;"></textarea>
+
+        <h3>What was the dominant emotion or energy of this quarter?</h3>
+        <p>Expansion? Contraction? Chaos? Focus? Building? Recovering?</p>
+        <textarea class="input-field" data-save-key="qr-energy" placeholder="The dominant energy was..."></textarea>
+
+        <hr>
+
+        <h2>Part 2: Goal Progress</h2>
+        <p>Review each goal from your 1-Year Goals. Assess honestly.</p>
+
+        <div class="card">
+          <h3>Goal 1:</h3>
+          <input type="text" class="input-field" data-save-key="qr-g1-name" placeholder="Goal name...">
+          <h4>Status:</h4>
+          <ul class="checklist">
+            <li>On track — solid progress</li>
+            <li>Behind — less progress than expected</li>
+            <li>At risk — unlikely at current pace</li>
+            <li>Achieved</li>
+            <li>Abandoned — no longer relevant</li>
+          </ul>
+          <h4>Progress this quarter:</h4>
+          <textarea class="input-field" data-save-key="qr-g1-progress" placeholder="What happened?"></textarea>
+          <h4>Obstacles:</h4>
+          <textarea class="input-field" data-save-key="qr-g1-obstacles" placeholder="What got in the way?"></textarea>
+          <h4>Adjustments needed:</h4>
+          <textarea class="input-field" data-save-key="qr-g1-adjust" placeholder="What needs to change?"></textarea>
+        </div>
+
+        <div class="card">
+          <h3>Goal 2:</h3>
+          <input type="text" class="input-field" data-save-key="qr-g2-name" placeholder="Goal name...">
+          <h4>Status:</h4>
+          <ul class="checklist">
+            <li>On track</li>
+            <li>Behind</li>
+            <li>At risk</li>
+            <li>Achieved</li>
+            <li>Abandoned</li>
+          </ul>
+          <h4>Progress this quarter:</h4>
+          <textarea class="input-field" data-save-key="qr-g2-progress" placeholder="What happened?"></textarea>
+          <h4>Adjustments needed:</h4>
+          <textarea class="input-field" data-save-key="qr-g2-adjust" placeholder="What needs to change?"></textarea>
+        </div>
+
+        <div class="card">
+          <h3>Goal 3:</h3>
+          <input type="text" class="input-field" data-save-key="qr-g3-name" placeholder="Goal name...">
+          <h4>Status:</h4>
+          <ul class="checklist">
+            <li>On track</li>
+            <li>Behind</li>
+            <li>At risk</li>
+            <li>Achieved</li>
+            <li>Abandoned</li>
+          </ul>
+          <h4>Progress this quarter:</h4>
+          <textarea class="input-field" data-save-key="qr-g3-progress" placeholder="What happened?"></textarea>
+        </div>
+
+        <hr>
+
+        <h2>Part 3: Life Map Check-In</h2>
+        <p>Rate your satisfaction in each domain (1-10):</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Domain</th>
+              <th>Score</th>
+              <th>Change</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Career</td>
+              <td><input type="text" class="input-field" data-save-key="qr-lm-career" style="margin: 0; width: 50px;"> /10</td>
+              <td><input type="text" class="input-field" data-save-key="qr-lm-career-change" style="margin: 0; width: 60px;" placeholder="+/-"></td>
+            </tr>
+            <tr>
+              <td>Relationships</td>
+              <td><input type="text" class="input-field" data-save-key="qr-lm-rel" style="margin: 0; width: 50px;"> /10</td>
+              <td><input type="text" class="input-field" data-save-key="qr-lm-rel-change" style="margin: 0; width: 60px;" placeholder="+/-"></td>
+            </tr>
+            <tr>
+              <td>Health</td>
+              <td><input type="text" class="input-field" data-save-key="qr-lm-health" style="margin: 0; width: 50px;"> /10</td>
+              <td><input type="text" class="input-field" data-save-key="qr-lm-health-change" style="margin: 0; width: 60px;" placeholder="+/-"></td>
+            </tr>
+            <tr>
+              <td>Meaning</td>
+              <td><input type="text" class="input-field" data-save-key="qr-lm-meaning" style="margin: 0; width: 50px;"> /10</td>
+              <td><input type="text" class="input-field" data-save-key="qr-lm-meaning-change" style="margin: 0; width: 60px;" placeholder="+/-"></td>
+            </tr>
+            <tr>
+              <td>Finances</td>
+              <td><input type="text" class="input-field" data-save-key="qr-lm-fin" style="margin: 0; width: 50px;"> /10</td>
+              <td><input type="text" class="input-field" data-save-key="qr-lm-fin-change" style="margin: 0; width: 60px;" placeholder="+/-"></td>
+            </tr>
+            <tr>
+              <td>Fun</td>
+              <td><input type="text" class="input-field" data-save-key="qr-lm-fun" style="margin: 0; width: 50px;"> /10</td>
+              <td><input type="text" class="input-field" data-save-key="qr-lm-fun-change" style="margin: 0; width: 60px;" placeholder="+/-"></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h4>Which domain improved most?</h4>
+        <textarea class="input-field" data-save-key="qr-lm-improved" placeholder="Your answer..."></textarea>
+
+        <h4>Which domain declined most?</h4>
+        <textarea class="input-field" data-save-key="qr-lm-declined" placeholder="Your answer..."></textarea>
+
+        <hr>
+
+        <h2>Part 4: Energy Audit</h2>
+
+        <h4>What was the biggest energy drain this quarter?</h4>
+        <textarea class="input-field" data-save-key="qr-energy-drain" placeholder="The biggest drain was..."></textarea>
+
+        <h4>What gave you the most energy this quarter?</h4>
+        <textarea class="input-field" data-save-key="qr-energy-source" placeholder="The biggest source was..."></textarea>
+
+        <h4>Energy effectiveness score:</h4>
+        <p>(High = energy spent on what matters. Low = energy scattered or wasted.)</p>
+        <input type="text" class="input-field" data-save-key="qr-energy-effect" placeholder="__/10" style="width: 80px; text-align: center;">
+
+        <hr>
+
+        <h2>Part 5: The Misalignment Check</h2>
+
+        <h4>Where was effort misaligned with priorities?</h4>
+        <textarea class="input-field" data-save-key="qr-misalign" placeholder="Where did you spend time on things that don't matter?"></textarea>
+
+        <h4>Where did you say "yes" when you should have said "no"?</h4>
+        <textarea class="input-field" data-save-key="qr-yes-no" placeholder="Your answer..."></textarea>
+
+        <h4>Are your goals still the right goals?</h4>
+        <p>Should any be modified, paused, abandoned, or added?</p>
+        <textarea class="input-field" data-save-key="qr-right-goals" placeholder="Your answer..."></textarea>
+
+        <hr>
+
+        <h2>Part 6: The Wins & Lessons</h2>
+
+        <h4>What are you most proud of?</h4>
+        <textarea class="input-field" data-save-key="qr-proud" placeholder="1. &#10;2. &#10;3. "></textarea>
+
+        <h4>What worked really well?</h4>
+        <textarea class="input-field" data-save-key="qr-worked" placeholder="1. &#10;2. &#10;3. "></textarea>
+
+        <h4>What mistakes did you make?</h4>
+        <textarea class="input-field" data-save-key="qr-mistakes" placeholder="1. &#10;2. &#10;3. "></textarea>
+
+        <hr>
+
+        <h2>Part 7: Course Correction</h2>
+
+        <h4>I need to START:</h4>
+        <textarea class="input-field" data-save-key="qr-start" placeholder="1. &#10;2. "></textarea>
+
+        <h4>I need to STOP:</h4>
+        <textarea class="input-field" data-save-key="qr-stop" placeholder="1. &#10;2. "></textarea>
+
+        <h4>I need to CONTINUE:</h4>
+        <textarea class="input-field" data-save-key="qr-continue" placeholder="1. &#10;2. "></textarea>
+
+        <hr>
+
+        <h2>Part 8: Next Quarter</h2>
+
+        <h3>What is the ONE big focus for next quarter?</h3>
+        <p>If you could only accomplish one significant thing in the next 90 days:</p>
+        <input type="text" class="input-field" data-save-key="qr-next-focus" placeholder="The one focus..." style="font-size: 1.1rem; font-weight: 500;">
+
+        <h4>Why this matters:</h4>
+        <textarea class="input-field" data-save-key="qr-next-why" placeholder="This matters because..."></textarea>
+
+        <h3>90-Day Outcomes</h3>
+        <p>3-5 outcomes you're committed to:</p>
+        <textarea class="input-field" data-save-key="qr-90-outcomes" placeholder="1. &#10;2. &#10;3. &#10;4. &#10;5. " style="min-height: 150px;"></textarea>
+
+        <hr>
+
+        <h2>Closing</h2>
+
+        <h3>Quarter rating:</h3>
+        <input type="text" class="input-field" data-save-key="qr-rating" placeholder="__/10" style="width: 80px; text-align: center; font-size: 1.2rem;">
+
+        <h3>Key insight to carry forward:</h3>
+        <textarea class="input-field" data-save-key="qr-insight" placeholder="The key insight is..."></textarea>
+
+        <h3>One word to describe the quarter ahead:</h3>
+        <input type="text" class="input-field" data-save-key="qr-next-word" placeholder="One word..." style="text-align: center; font-weight: 500;">
+
+        <hr>
+
+        <p class="page-meta">Review completed: <input type="text" class="input-field" data-save-key="qr-completed" placeholder="Date..." style="display: inline; width: 150px; margin: 0;"></p>
+      </div>
+    </main>
+  </div>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

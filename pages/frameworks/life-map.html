@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Life Map Framework — CEO Personal OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+
+  <div class="layout">
+    <nav class="sidebar">
+      <div class="sidebar-header">
+        <h1>CEO Personal OS</h1>
+        <p>Clarity, not complexity</p>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Start Here</div>
+        <ul>
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../north-star.html">North Star</a></li>
+          <li><a href="../principles.html">Principles</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Frameworks</div>
+        <ul>
+          <li><a href="annual-review.html">Annual Review</a></li>
+          <li><a href="vivid-vision.html">Vivid Vision</a></li>
+          <li><a href="ideal-life-costing.html">Ideal Life Costing</a></li>
+          <li><a href="life-map.html" class="active">Life Map</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Interviews</div>
+        <ul>
+          <li><a href="../interviews/past-year.html">Past Year Reflection</a></li>
+          <li><a href="../interviews/identity-values.html">Identity & Values</a></li>
+          <li><a href="../interviews/future-self.html">Future Self</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Reviews</div>
+        <ul>
+          <li><a href="../reviews/daily.html">Daily Check-In</a></li>
+          <li><a href="../reviews/weekly.html">Weekly Review</a></li>
+          <li><a href="../reviews/quarterly.html">Quarterly Review</a></li>
+          <li><a href="../reviews/annual.html">Annual Review</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Goals</div>
+        <ul>
+          <li><a href="../goals/1-year.html">1-Year Goals</a></li>
+          <li><a href="../goals/3-year.html">3-Year Vision</a></li>
+          <li><a href="../goals/10-year.html">10-Year Direction</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">System</div>
+        <ul>
+          <li><a href="../memory.html">Memory</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="main">
+      <div class="content">
+        <div class="page-header">
+          <h1>Life Map Framework</h1>
+          <p class="lead">A holistic audit of your life across six essential domains. Identify imbalances and make decisions that optimize for overall life quality — not just success in one area.</p>
+          <p><span class="badge badge-time">1-2 hours</span> <span class="badge">Quarterly check / Annual deep review</span></p>
+        </div>
+
+        <div class="callout callout-info">
+          <div class="callout-title">Adapted from Alex Lieberman</div>
+          <p style="margin: 0;">This framework is adapted from Alex Lieberman's Life Map approach. Follow @businessbarista for more.</p>
+        </div>
+
+        <h2>The Six Domains</h2>
+        <ol>
+          <li><strong>Career</strong> — Work, professional growth, impact, and contribution</li>
+          <li><strong>Relationships</strong> — Partner, family, friends, community</li>
+          <li><strong>Health</strong> — Physical fitness, mental health, energy, longevity</li>
+          <li><strong>Meaning</strong> — Purpose, spirituality, legacy, what makes life significant</li>
+          <li><strong>Finances</strong> — Income, wealth, security, freedom</li>
+          <li><strong>Fun</strong> — Play, adventure, leisure, joy</li>
+        </ol>
+
+        <blockquote>
+          <p>A thriving life requires attention to all six. Excellence in one cannot compensate for neglect of another.</p>
+        </blockquote>
+
+        <hr>
+
+        <h2>Current State Assessment</h2>
+        <p>For each domain, rate your satisfaction (1-10) and describe your honest assessment.</p>
+
+        <div class="card">
+          <h3>1. Career</h3>
+          <p><strong>Satisfaction:</strong> <input type="text" class="input-field" data-save-key="lm-career-score" style="display: inline; width: 60px; margin: 0;"> / 10</p>
+
+          <h4>Current state:</h4>
+          <textarea class="input-field" data-save-key="lm-career-state" placeholder="Where are you professionally? What's working? What's not?"></textarea>
+
+          <h4>Energy drains:</h4>
+          <textarea class="input-field" data-save-key="lm-career-drains" placeholder="What drains energy in this domain?"></textarea>
+
+          <h4>Energy sources:</h4>
+          <textarea class="input-field" data-save-key="lm-career-sources" placeholder="What provides energy in this domain?"></textarea>
+
+          <h4>Biggest opportunity:</h4>
+          <input type="text" class="input-field" data-save-key="lm-career-opp">
+
+          <h4>Biggest risk:</h4>
+          <input type="text" class="input-field" data-save-key="lm-career-risk">
+        </div>
+
+        <div class="card">
+          <h3>2. Relationships</h3>
+          <p><strong>Satisfaction:</strong> <input type="text" class="input-field" data-save-key="lm-rel-score" style="display: inline; width: 60px; margin: 0;"> / 10</p>
+
+          <h4>Current state:</h4>
+          <textarea class="input-field" data-save-key="lm-rel-state" placeholder="How are your key relationships? Partner, family, friendships?"></textarea>
+
+          <h4>Energy drains:</h4>
+          <textarea class="input-field" data-save-key="lm-rel-drains" placeholder="What drains energy in this domain?"></textarea>
+
+          <h4>Energy sources:</h4>
+          <textarea class="input-field" data-save-key="lm-rel-sources" placeholder="What provides energy in this domain?"></textarea>
+        </div>
+
+        <div class="card">
+          <h3>3. Health</h3>
+          <p><strong>Satisfaction:</strong> <input type="text" class="input-field" data-save-key="lm-health-score" style="display: inline; width: 60px; margin: 0;"> / 10</p>
+
+          <h4>Current state:</h4>
+          <textarea class="input-field" data-save-key="lm-health-state" placeholder="How is your physical and mental health? Energy? Fitness? Sleep?"></textarea>
+
+          <h4>Energy drains:</h4>
+          <textarea class="input-field" data-save-key="lm-health-drains" placeholder="What drains energy in this domain?"></textarea>
+
+          <h4>Energy sources:</h4>
+          <textarea class="input-field" data-save-key="lm-health-sources" placeholder="What provides energy in this domain?"></textarea>
+        </div>
+
+        <div class="card">
+          <h3>4. Meaning</h3>
+          <p><strong>Satisfaction:</strong> <input type="text" class="input-field" data-save-key="lm-meaning-score" style="display: inline; width: 60px; margin: 0;"> / 10</p>
+
+          <h4>Current state:</h4>
+          <textarea class="input-field" data-save-key="lm-meaning-state" placeholder="Do you feel a sense of purpose? Are you living according to your values?"></textarea>
+
+          <h4>Energy drains:</h4>
+          <textarea class="input-field" data-save-key="lm-meaning-drains" placeholder="What drains energy in this domain?"></textarea>
+
+          <h4>Energy sources:</h4>
+          <textarea class="input-field" data-save-key="lm-meaning-sources" placeholder="What provides energy in this domain?"></textarea>
+        </div>
+
+        <div class="card">
+          <h3>5. Finances</h3>
+          <p><strong>Satisfaction:</strong> <input type="text" class="input-field" data-save-key="lm-fin-score" style="display: inline; width: 60px; margin: 0;"> / 10</p>
+
+          <h4>Current state:</h4>
+          <textarea class="input-field" data-save-key="lm-fin-state" placeholder="How is your financial situation? Security? Growth? Freedom?"></textarea>
+
+          <h4>Energy drains:</h4>
+          <textarea class="input-field" data-save-key="lm-fin-drains" placeholder="What drains energy in this domain?"></textarea>
+
+          <h4>Energy sources:</h4>
+          <textarea class="input-field" data-save-key="lm-fin-sources" placeholder="What provides energy in this domain?"></textarea>
+        </div>
+
+        <div class="card">
+          <h3>6. Fun</h3>
+          <p><strong>Satisfaction:</strong> <input type="text" class="input-field" data-save-key="lm-fun-score" style="display: inline; width: 60px; margin: 0;"> / 10</p>
+
+          <h4>Current state:</h4>
+          <textarea class="input-field" data-save-key="lm-fun-state" placeholder="Are you having fun? Playing? Experiencing joy? Or all work?"></textarea>
+
+          <h4>Energy drains:</h4>
+          <textarea class="input-field" data-save-key="lm-fun-drains" placeholder="What drains energy in this domain?"></textarea>
+
+          <h4>Energy sources:</h4>
+          <textarea class="input-field" data-save-key="lm-fun-sources" placeholder="What provides energy in this domain?"></textarea>
+        </div>
+
+        <hr>
+
+        <h2>Score Summary</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Domain</th>
+              <th>Score</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Career</td>
+              <td><input type="text" class="input-field" data-save-key="lm-sum-career" style="margin: 0; width: 50px;"> / 10</td>
+              <td><input type="text" class="input-field" data-save-key="lm-sum-career-note" style="margin: 0;"></td>
+            </tr>
+            <tr>
+              <td>Relationships</td>
+              <td><input type="text" class="input-field" data-save-key="lm-sum-rel" style="margin: 0; width: 50px;"> / 10</td>
+              <td><input type="text" class="input-field" data-save-key="lm-sum-rel-note" style="margin: 0;"></td>
+            </tr>
+            <tr>
+              <td>Health</td>
+              <td><input type="text" class="input-field" data-save-key="lm-sum-health" style="margin: 0; width: 50px;"> / 10</td>
+              <td><input type="text" class="input-field" data-save-key="lm-sum-health-note" style="margin: 0;"></td>
+            </tr>
+            <tr>
+              <td>Meaning</td>
+              <td><input type="text" class="input-field" data-save-key="lm-sum-meaning" style="margin: 0; width: 50px;"> / 10</td>
+              <td><input type="text" class="input-field" data-save-key="lm-sum-meaning-note" style="margin: 0;"></td>
+            </tr>
+            <tr>
+              <td>Finances</td>
+              <td><input type="text" class="input-field" data-save-key="lm-sum-fin" style="margin: 0; width: 50px;"> / 10</td>
+              <td><input type="text" class="input-field" data-save-key="lm-sum-fin-note" style="margin: 0;"></td>
+            </tr>
+            <tr>
+              <td>Fun</td>
+              <td><input type="text" class="input-field" data-save-key="lm-sum-fun" style="margin: 0; width: 50px;"> / 10</td>
+              <td><input type="text" class="input-field" data-save-key="lm-sum-fun-note" style="margin: 0;"></td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td><strong>Average</strong></td>
+              <td><strong><input type="text" class="input-field" data-save-key="lm-sum-avg" style="margin: 0; width: 50px; font-weight: bold;"> / 10</strong></td>
+              <td></td>
+            </tr>
+          </tfoot>
+        </table>
+
+        <hr>
+
+        <h2>Analysis</h2>
+
+        <h4>Which domain improved most recently?</h4>
+        <textarea class="input-field" data-save-key="lm-improved" placeholder="Your answer..."></textarea>
+
+        <h4>Which domain declined most?</h4>
+        <textarea class="input-field" data-save-key="lm-declined" placeholder="Your answer..."></textarea>
+
+        <h4>Is any domain reaching critical levels (below 5)?</h4>
+        <textarea class="input-field" data-save-key="lm-critical" placeholder="Your answer..."></textarea>
+
+        <h4>The Keystone Domain — which one, if improved, would have the greatest positive effect on the others?</h4>
+        <textarea class="input-field" data-save-key="lm-keystone" placeholder="Your answer and why..."></textarea>
+
+        <hr>
+
+        <h2>Quarterly Focus</h2>
+        <p>You can't improve everything at once. Based on your analysis:</p>
+
+        <h4>Primary Focus Domain:</h4>
+        <input type="text" class="input-field" data-save-key="lm-focus-1" placeholder="Domain...">
+        <h4>Specific goal:</h4>
+        <textarea class="input-field" data-save-key="lm-focus-1-goal" placeholder="What will you achieve?"></textarea>
+
+        <h4>Secondary Focus Domain:</h4>
+        <input type="text" class="input-field" data-save-key="lm-focus-2" placeholder="Domain...">
+        <h4>Specific goal:</h4>
+        <textarea class="input-field" data-save-key="lm-focus-2-goal" placeholder="What will you achieve?"></textarea>
+
+        <hr>
+
+        <h2>Key Principles</h2>
+        <ol>
+          <li><strong>Balance is not equal allocation.</strong> Different seasons require different emphasis. The goal is intentional imbalance, not accidental neglect.</li>
+          <li><strong>You can't pour from an empty cup.</strong> Health and energy are foundational.</li>
+          <li><strong>Relationships are the multiplier.</strong> Strong relationships make every other domain richer.</li>
+          <li><strong>Fun is not optional.</strong> Play is essential to creativity, resilience, and sanity.</li>
+          <li><strong>Meaning is the anchor.</strong> Without purpose, achievement feels empty.</li>
+          <li><strong>Review regularly.</strong> Your Life Map should be a living document.</li>
+        </ol>
+
+        <hr>
+
+        <p class="page-meta">Created: <input type="text" class="input-field" data-save-key="lm-created" placeholder="Date..." style="display: inline; width: 150px; margin: 0;"> | Last updated: <input type="text" class="input-field" data-save-key="lm-updated" placeholder="Date..." style="display: inline; width: 150px; margin: 0;"></p>
+      </div>
+    </main>
+  </div>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

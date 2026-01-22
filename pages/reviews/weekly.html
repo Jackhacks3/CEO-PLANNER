@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly Review — CEO Personal OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+
+  <div class="layout">
+    <nav class="sidebar">
+      <div class="sidebar-header">
+        <h1>CEO Personal OS</h1>
+        <p>Clarity, not complexity</p>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Start Here</div>
+        <ul>
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../north-star.html">North Star</a></li>
+          <li><a href="../principles.html">Principles</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Frameworks</div>
+        <ul>
+          <li><a href="../frameworks/annual-review.html">Annual Review</a></li>
+          <li><a href="../frameworks/vivid-vision.html">Vivid Vision</a></li>
+          <li><a href="../frameworks/ideal-life-costing.html">Ideal Life Costing</a></li>
+          <li><a href="../frameworks/life-map.html">Life Map</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Interviews</div>
+        <ul>
+          <li><a href="../interviews/past-year.html">Past Year Reflection</a></li>
+          <li><a href="../interviews/identity-values.html">Identity & Values</a></li>
+          <li><a href="../interviews/future-self.html">Future Self</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Reviews</div>
+        <ul>
+          <li><a href="daily.html">Daily Check-In</a></li>
+          <li><a href="weekly.html" class="active">Weekly Review</a></li>
+          <li><a href="quarterly.html">Quarterly Review</a></li>
+          <li><a href="annual.html">Annual Review</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Goals</div>
+        <ul>
+          <li><a href="../goals/1-year.html">1-Year Goals</a></li>
+          <li><a href="../goals/3-year.html">3-Year Vision</a></li>
+          <li><a href="../goals/10-year.html">10-Year Direction</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">System</div>
+        <ul>
+          <li><a href="../memory.html">Memory</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="main">
+      <div class="content">
+        <div class="page-header">
+          <h1>Weekly Review</h1>
+          <p class="lead">A pattern recognition exercise. What moved the needle? What was noise? Where did time leak? The weekly review is not a task list audit — it's about seeing clearly.</p>
+          <p><span class="badge badge-time">30 minutes</span> <span class="badge">Sunday evening or Monday morning</span></p>
+        </div>
+
+        <div class="card" style="text-align: center; margin-bottom: 2rem;">
+          <p style="margin: 0;"><strong>Week:</strong> <input type="text" class="input-field" data-save-key="weekly-week" placeholder="e.g., 2025-W03" style="display: inline; width: 150px; margin: 0;"></p>
+        </div>
+
+        <h2>Part 1: What Happened</h2>
+
+        <h3>The Needle Movers</h3>
+        <p>What actually moved things forward this week? Not just completed tasks — things that created real progress or value.</p>
+        <textarea class="input-field" data-save-key="weekly-needle" placeholder="1. &#10;2. &#10;3. " style="min-height: 120px;"></textarea>
+
+        <h3>The Noise</h3>
+        <p>What felt busy but didn't actually matter? Activities that consumed time without creating value.</p>
+        <textarea class="input-field" data-save-key="weekly-noise" placeholder="1. &#10;2. &#10;3. " style="min-height: 120px;"></textarea>
+
+        <h3>The Time Leaks</h3>
+        <p>Where did time disappear that you didn't intend? Meetings that went too long, rabbit holes, distractions.</p>
+        <textarea class="input-field" data-save-key="weekly-leaks" placeholder="1. &#10;2. &#10;3. " style="min-height: 120px;"></textarea>
+
+        <hr>
+
+        <h2>Part 2: Energy Analysis</h2>
+
+        <h3>Energy Highs</h3>
+        <p>When did you feel most energized, focused, and effective?</p>
+        <textarea class="input-field" data-save-key="weekly-energy-high" placeholder="Moment/Activity:&#10;&#10;What created that energy?" style="min-height: 100px;"></textarea>
+
+        <h3>Energy Lows</h3>
+        <p>When did you feel most drained, scattered, or ineffective?</p>
+        <textarea class="input-field" data-save-key="weekly-energy-low" placeholder="Moment/Activity:&#10;&#10;What caused that drain?" style="min-height: 100px;"></textarea>
+
+        <h3>Energy Score for the Week:</h3>
+        <input type="text" class="input-field" data-save-key="weekly-energy-score" placeholder="__/10" style="width: 80px; text-align: center; font-size: 1.2rem;">
+
+        <hr>
+
+        <h2>Part 3: Priorities Check</h2>
+
+        <h3>Last Week's Priority</h3>
+        <p>What did you say was your main priority last week?</p>
+        <textarea class="input-field" data-save-key="weekly-last-priority" placeholder="My priority was..."></textarea>
+
+        <h4>How did you do?</h4>
+        <ul class="checklist">
+          <li>Completed / Solid progress</li>
+          <li>Partial progress</li>
+          <li>Didn't happen</li>
+          <li>Became irrelevant</li>
+        </ul>
+
+        <h4>If not completed, why?</h4>
+        <textarea class="input-field" data-save-key="weekly-why-not" placeholder="What got in the way?"></textarea>
+
+        <h3>North Star Alignment</h3>
+        <p>Did your time this week align with what you said matters most?</p>
+        <ul class="checklist">
+          <li><strong>Yes</strong> — I spent most of my energy on what matters</li>
+          <li><strong>Partially</strong> — Some alignment, some drift</li>
+          <li><strong>No</strong> — I got pulled into things that don't serve my priorities</li>
+        </ul>
+
+        <h4>If not aligned, what pulled you off track?</h4>
+        <textarea class="input-field" data-save-key="weekly-off-track" placeholder="What pulled you away?"></textarea>
+
+        <hr>
+
+        <h2>Part 4: Relationships Check</h2>
+
+        <h4>Who did I spend meaningful time with this week?</h4>
+        <textarea class="input-field" data-save-key="weekly-rel-time" placeholder="People..."></textarea>
+
+        <h4>Who did I neglect that matters?</h4>
+        <textarea class="input-field" data-save-key="weekly-rel-neglect" placeholder="People..."></textarea>
+
+        <h4>Any relationship friction to address?</h4>
+        <textarea class="input-field" data-save-key="weekly-rel-friction" placeholder="Issues..."></textarea>
+
+        <hr>
+
+        <h2>Part 5: The Learning</h2>
+
+        <h3>One Strategic Insight</h3>
+        <p>What did you learn this week that changes how you think about your work, life, or priorities?</p>
+        <textarea class="input-field" data-save-key="weekly-insight" placeholder="The insight was..." style="min-height: 100px;"></textarea>
+
+        <h3>What Would You Do Differently?</h3>
+        <p>If you could redo this week, what one thing would you change?</p>
+        <textarea class="input-field" data-save-key="weekly-different" placeholder="I would..."></textarea>
+
+        <h3>What Worked That You Should Repeat?</h3>
+        <p>What system, approach, or decision worked well that you should continue?</p>
+        <textarea class="input-field" data-save-key="weekly-repeat" placeholder="I should repeat..."></textarea>
+
+        <hr>
+
+        <h2>Part 6: Next Week</h2>
+
+        <h3>One Adjustment</h3>
+        <p>Based on this review, what ONE thing will you adjust next week?</p>
+        <textarea class="input-field" data-save-key="weekly-adjust" placeholder="I will adjust..."></textarea>
+
+        <h3>Next Week's Priority</h3>
+        <p>What is the ONE thing that matters most next week?</p>
+        <input type="text" class="input-field" data-save-key="weekly-next-priority" placeholder="Next week's priority..." style="font-size: 1.1rem; font-weight: 500;">
+
+        <h4>Why this matters:</h4>
+        <textarea class="input-field" data-save-key="weekly-next-why" placeholder="This matters because..."></textarea>
+
+        <h3>Commitments</h3>
+        <h4>I will:</h4>
+        <textarea class="input-field" data-save-key="weekly-will" placeholder="- "></textarea>
+
+        <h4>I will NOT:</h4>
+        <textarea class="input-field" data-save-key="weekly-will-not" placeholder="- "></textarea>
+
+        <hr>
+
+        <h2>Closing</h2>
+
+        <h3>One sentence summary of this week:</h3>
+        <input type="text" class="input-field" data-save-key="weekly-summary" placeholder="This week was..." style="font-style: italic;">
+
+        <h3>Overall week rating:</h3>
+        <input type="text" class="input-field" data-save-key="weekly-rating" placeholder="__/10" style="width: 80px; text-align: center; font-size: 1.2rem;">
+
+        <h3>Ready for next week?</h3>
+        <ul class="checklist">
+          <li><strong>Yes</strong> — clear and energized</li>
+          <li><strong>Mostly</strong> — need a bit more recovery</li>
+          <li><strong>No</strong> — need to reset before diving in</li>
+        </ul>
+
+        <hr>
+
+        <p class="page-meta">Review completed: <input type="text" class="input-field" data-save-key="weekly-completed" placeholder="Date..." style="display: inline; width: 150px; margin: 0;"></p>
+      </div>
+    </main>
+  </div>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

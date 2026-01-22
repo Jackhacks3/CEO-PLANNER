@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — CEO Personal OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    @media (max-width: 768px) {
+      .dashboard-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .stat-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+    }
+
+    .stat-card h3 {
+      margin: 0 0 0.5rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .stat-value {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1;
+    }
+
+    .stat-value.accent {
+      color: var(--accent);
+    }
+
+    .stat-subtitle {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 0.5rem;
+    }
+
+    .streak-flames {
+      font-size: 1.5rem;
+      margin-left: 0.5rem;
+    }
+
+    .progress-section {
+      margin-bottom: 2rem;
+    }
+
+    .progress-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      margin-bottom: 0.75rem;
+    }
+
+    .progress-item-info {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .progress-icon {
+      width: 2.5rem;
+      height: 2.5rem;
+      background: var(--bg-tertiary);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+    }
+
+    .progress-icon.completed {
+      background: rgba(22, 163, 74, 0.1);
+      color: var(--success);
+    }
+
+    .progress-item-text h4 {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .progress-item-text p {
+      margin: 0;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .progress-status {
+      padding: 0.25rem 0.75rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.75rem;
+      font-weight: 500;
+    }
+
+    .progress-status.completed {
+      background: rgba(22, 163, 74, 0.1);
+      color: var(--success);
+    }
+
+    .progress-status.in-progress {
+      background: rgba(202, 138, 4, 0.1);
+      color: var(--warning);
+    }
+
+    .progress-status.not-started {
+      background: var(--bg-tertiary);
+      color: var(--text-muted);
+    }
+
+    .quick-actions {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    @media (max-width: 768px) {
+      .quick-actions {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .quick-action {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 1rem;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      text-decoration: none;
+      color: var(--text-primary);
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .quick-action:hover {
+      border-color: var(--accent);
+      box-shadow: var(--shadow-md);
+      text-decoration: none;
+    }
+
+    .quick-action-icon {
+      font-size: 1.5rem;
+    }
+
+    .quick-action-text h4 {
+      margin: 0;
+      font-size: 0.9rem;
+    }
+
+    .quick-action-text p {
+      margin: 0;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .today-focus {
+      background: linear-gradient(135deg, var(--accent) 0%, #1d4ed8 100%);
+      color: white;
+      padding: 2rem;
+      border-radius: var(--radius-lg);
+      margin-bottom: 2rem;
+    }
+
+    .today-focus h3 {
+      margin: 0 0 0.5rem;
+      font-size: 0.9rem;
+      opacity: 0.8;
+      color: white;
+    }
+
+    .today-focus-content {
+      font-size: 1.5rem;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    .today-focus-empty {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    .today-focus a {
+      color: white;
+      text-decoration: underline;
+    }
+
+    .recent-activity {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+    }
+
+    .recent-activity h3 {
+      margin: 0 0 1rem;
+    }
+
+    .activity-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .activity-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .activity-item:last-child {
+      border-bottom: none;
+    }
+
+    .activity-dot {
+      width: 0.5rem;
+      height: 0.5rem;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+
+    .activity-text {
+      flex: 1;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .activity-time {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .calendar-streak {
+      display: flex;
+      gap: 0.25rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+
+    .calendar-day {
+      width: 1.5rem;
+      height: 1.5rem;
+      border-radius: var(--radius-sm);
+      background: var(--bg-tertiary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.65rem;
+      color: var(--text-muted);
+    }
+
+    .calendar-day.completed {
+      background: var(--accent);
+      color: white;
+    }
+
+    .calendar-day.today {
+      border: 2px solid var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+
+  <div class="layout">
+    <nav class="sidebar">
+      <div class="sidebar-header">
+        <h1>CEO Personal OS</h1>
+        <p>Clarity, not complexity</p>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Start Here</div>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="dashboard.html" class="active">Dashboard</a></li>
+          <li><a href="north-star.html">North Star</a></li>
+          <li><a href="principles.html">Principles</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Frameworks</div>
+        <ul>
+          <li><a href="frameworks/annual-review.html">Annual Review</a></li>
+          <li><a href="frameworks/vivid-vision.html">Vivid Vision</a></li>
+          <li><a href="frameworks/ideal-life-costing.html">Ideal Life Costing</a></li>
+          <li><a href="frameworks/life-map.html">Life Map</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Interviews</div>
+        <ul>
+          <li><a href="interviews/past-year.html">Past Year Reflection</a></li>
+          <li><a href="interviews/identity-values.html">Identity & Values</a></li>
+          <li><a href="interviews/future-self.html">Future Self</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Reviews</div>
+        <ul>
+          <li><a href="reviews/daily.html">Daily Check-In</a></li>
+          <li><a href="reviews/weekly.html">Weekly Review</a></li>
+          <li><a href="reviews/quarterly.html">Quarterly Review</a></li>
+          <li><a href="reviews/annual.html">Annual Review</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Goals</div>
+        <ul>
+          <li><a href="goals/1-year.html">1-Year Goals</a></li>
+          <li><a href="goals/3-year.html">3-Year Vision</a></li>
+          <li><a href="goals/10-year.html">10-Year Direction</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">System</div>
+        <ul>
+          <li><a href="memory.html">Memory</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="main">
+      <div class="content">
+        <div class="page-header">
+          <h1>Dashboard</h1>
+          <p class="lead">Your personal operating system at a glance. Track progress, maintain streaks, and stay focused on what matters.</p>
+        </div>
+
+        <!-- Today's Focus -->
+        <div class="today-focus" id="todayFocus">
+          <h3>TODAY'S PRIORITY</h3>
+          <div class="today-focus-content" id="todayFocusContent">
+            Loading...
+          </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <h2 style="border: none; margin-top: 0;">Quick Actions</h2>
+        <div class="quick-actions">
+          <a href="reviews/daily.html" class="quick-action">
+            <span class="quick-action-icon">&#9728;</span>
+            <div class="quick-action-text">
+              <h4>Daily Check-In</h4>
+              <p>5 minutes</p>
+            </div>
+          </a>
+          <a href="reviews/weekly.html" class="quick-action">
+            <span class="quick-action-icon">&#128197;</span>
+            <div class="quick-action-text">
+              <h4>Weekly Review</h4>
+              <p>30 minutes</p>
+            </div>
+          </a>
+          <a href="north-star.html" class="quick-action">
+            <span class="quick-action-icon">&#11088;</span>
+            <div class="quick-action-text">
+              <h4>North Star</h4>
+              <p>Your compass</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="dashboard-grid">
+          <div class="stat-card">
+            <h3>Daily Streak</h3>
+            <div class="stat-value accent" id="dailyStreak">0<span class="streak-flames" id="streakFlames"></span></div>
+            <div class="stat-subtitle" id="streakSubtitle">Start your first check-in</div>
+          </div>
+          <div class="stat-card">
+            <h3>Weekly Reviews</h3>
+            <div class="stat-value" id="weeklyCount">0</div>
+            <div class="stat-subtitle" id="weeklySubtitle">Completed this month</div>
+          </div>
+          <div class="stat-card">
+            <h3>Frameworks Completed</h3>
+            <div class="stat-value" id="frameworkCount">0/4</div>
+            <div class="stat-subtitle">Keep building clarity</div>
+          </div>
+          <div class="stat-card">
+            <h3>Goals Defined</h3>
+            <div class="stat-value" id="goalsCount">0/3</div>
+            <div class="stat-subtitle">1-year, 3-year, 10-year</div>
+          </div>
+        </div>
+
+        <!-- Check-in Calendar -->
+        <h2>This Month's Check-ins</h2>
+        <div class="stat-card">
+          <div class="calendar-streak" id="calendarStreak">
+            <!-- Generated by JS -->
+          </div>
+        </div>
+
+        <!-- Framework Progress -->
+        <h2>Framework Progress</h2>
+        <div class="progress-section" id="frameworkProgress">
+          <!-- Generated by JS -->
+        </div>
+
+        <!-- Recent Activity -->
+        <h2>Recent Activity</h2>
+        <div class="recent-activity">
+          <ul class="activity-list" id="activityList">
+            <li class="activity-item">
+              <span class="activity-dot"></span>
+              <span class="activity-text">No activity yet. Start with a daily check-in!</span>
+              <span class="activity-time"></span>
+            </li>
+          </ul>
+        </div>
+
+        <hr>
+
+        <!-- Data Management -->
+        <h2>Data Management</h2>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>Export Data</h3>
+            <p>Download all your entries as a JSON backup file.</p>
+            <button onclick="exportAllData()" class="input-field" style="cursor: pointer; background: var(--accent); color: white; border: none; padding: 0.75rem 1.5rem;">Export Backup</button>
+          </div>
+          <div class="card">
+            <h3>Import Data</h3>
+            <p>Restore from a previous backup file.</p>
+            <input type="file" id="importFile" accept=".json" style="display: none;" onchange="importData(event)">
+            <button onclick="document.getElementById('importFile').click()" class="input-field" style="cursor: pointer;">Import Backup</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <button class="back-to-top" aria-label="Back to top">&#8593;</button>
+  <script src="../js/main.js"></script>
+  <script src="../js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1-Year Goals — CEO Personal OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+
+  <div class="layout">
+    <nav class="sidebar">
+      <div class="sidebar-header">
+        <h1>CEO Personal OS</h1>
+        <p>Clarity, not complexity</p>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Start Here</div>
+        <ul>
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../dashboard.html">Dashboard</a></li>
+          <li><a href="../north-star.html">North Star</a></li>
+          <li><a href="../principles.html">Principles</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Frameworks</div>
+        <ul>
+          <li><a href="../frameworks/annual-review.html">Annual Review</a></li>
+          <li><a href="../frameworks/vivid-vision.html">Vivid Vision</a></li>
+          <li><a href="../frameworks/ideal-life-costing.html">Ideal Life Costing</a></li>
+          <li><a href="../frameworks/life-map.html">Life Map</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Interviews</div>
+        <ul>
+          <li><a href="../interviews/past-year.html">Past Year Reflection</a></li>
+          <li><a href="../interviews/identity-values.html">Identity & Values</a></li>
+          <li><a href="../interviews/future-self.html">Future Self</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Reviews</div>
+        <ul>
+          <li><a href="../reviews/daily.html">Daily Check-In</a></li>
+          <li><a href="../reviews/weekly.html">Weekly Review</a></li>
+          <li><a href="../reviews/quarterly.html">Quarterly Review</a></li>
+          <li><a href="../reviews/annual.html">Annual Review</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Goals</div>
+        <ul>
+          <li><a href="1-year.html" class="active">1-Year Goals</a></li>
+          <li><a href="3-year.html">3-Year Vision</a></li>
+          <li><a href="10-year.html">10-Year Direction</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">System</div>
+        <ul>
+          <li><a href="../memory.html">Memory</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="main">
+      <div class="content">
+        <div class="page-header">
+          <h1>One-Year Goals</h1>
+          <p class="lead">These are your commitments for the next 12 months. Not wishes — commitments. Keep the list short (3-5 goals). Vague goals become forgotten goals.</p>
+        </div>
+
+        <div class="card" style="text-align: center; margin-bottom: 2rem;">
+          <p style="margin: 0;"><strong>Planning Year:</strong> <input type="text" class="input-field" data-save-key="1yr-year" placeholder="2025" style="display: inline; width: 100px; margin: 0;"></p>
+        </div>
+
+        <!-- Progress Overview -->
+        <div class="card" id="goalProgressOverview" style="background: linear-gradient(135deg, var(--accent) 0%, #1d4ed8 100%); color: white; margin-bottom: 2rem;">
+          <h3 style="color: white; margin-top: 0; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.8;">Progress Overview</h3>
+          <div style="display: flex; gap: 2rem; flex-wrap: wrap;">
+            <div>
+              <div id="goalsCompleteCount" style="font-size: 2.5rem; font-weight: 700; line-height: 1;">0/5</div>
+              <div style="font-size: 0.85rem; opacity: 0.8;">Goals Complete</div>
+            </div>
+            <div>
+              <div id="goalsOnTrackCount" style="font-size: 2.5rem; font-weight: 700; line-height: 1;">0</div>
+              <div style="font-size: 0.85rem; opacity: 0.8;">On Track</div>
+            </div>
+            <div>
+              <div id="goalsAtRiskCount" style="font-size: 2.5rem; font-weight: 700; line-height: 1;">0</div>
+              <div style="font-size: 0.85rem; opacity: 0.8;">At Risk</div>
+            </div>
+          </div>
+          <div id="progressBar" style="margin-top: 1rem; height: 8px; background: rgba(255,255,255,0.3); border-radius: 4px; overflow: hidden;">
+            <div id="progressFill" style="height: 100%; width: 0%; background: white; border-radius: 4px; transition: width 0.3s ease;"></div>
+          </div>
+        </div>
+
+        <div class="callout callout-info">
+          <div class="callout-title">Before Adding a Goal, Ask:</div>
+          <ol style="margin-bottom: 0;">
+            <li><strong>Is this truly important?</strong> Does it align with my North Star?</li>
+            <li><strong>Is this mine?</strong> Do I want this, or do I think I should want it?</li>
+            <li><strong>Is this specific?</strong> Can I tell when I've achieved it?</li>
+            <li><strong>Is this possible?</strong> Could this actually happen in 12 months?</li>
+          </ol>
+        </div>
+
+        <hr>
+
+        <h2>The Goals</h2>
+
+        <div class="card">
+          <h3>Goal 1</h3>
+          <h4>The goal stated clearly:</h4>
+          <textarea class="input-field" data-save-key="1yr-g1-goal" placeholder="Write a specific, measurable statement of what success looks like..." style="min-height: 80px;"></textarea>
+
+          <h4>Why this matters:</h4>
+          <textarea class="input-field" data-save-key="1yr-g1-why" placeholder="Why is this important? What does achieving it enable?"></textarea>
+
+          <h4>Life Map domain:</h4>
+          <ul class="checklist">
+            <li>Career</li>
+            <li>Relationships</li>
+            <li>Health</li>
+            <li>Meaning</li>
+            <li>Finances</li>
+            <li>Fun</li>
+          </ul>
+
+          <h4>Success looks like:</h4>
+          <textarea class="input-field" data-save-key="1yr-g1-success" placeholder="- Specific milestone&#10;- Specific milestone&#10;- Specific milestone"></textarea>
+
+          <h4>Key actions required:</h4>
+          <textarea class="input-field" data-save-key="1yr-g1-actions" placeholder="1. &#10;2. &#10;3. "></textarea>
+
+          <h4>Current status:</h4>
+          <select class="input-field" data-save-key="1yr-g1-status">
+            <option>Not Started</option>
+            <option>In Progress</option>
+            <option>On Track</option>
+            <option>Behind</option>
+            <option>At Risk</option>
+            <option>Complete</option>
+          </select>
+        </div>
+
+        <div class="card">
+          <h3>Goal 2</h3>
+          <h4>The goal stated clearly:</h4>
+          <textarea class="input-field" data-save-key="1yr-g2-goal" placeholder="Write a specific, measurable statement..." style="min-height: 80px;"></textarea>
+
+          <h4>Why this matters:</h4>
+          <textarea class="input-field" data-save-key="1yr-g2-why" placeholder="Why is this important?"></textarea>
+
+          <h4>Success looks like:</h4>
+          <textarea class="input-field" data-save-key="1yr-g2-success" placeholder="- Specific milestone&#10;- Specific milestone"></textarea>
+
+          <h4>Key actions required:</h4>
+          <textarea class="input-field" data-save-key="1yr-g2-actions" placeholder="1. &#10;2. &#10;3. "></textarea>
+
+          <h4>Current status:</h4>
+          <select class="input-field" data-save-key="1yr-g2-status">
+            <option>Not Started</option>
+            <option>In Progress</option>
+            <option>On Track</option>
+            <option>Behind</option>
+            <option>At Risk</option>
+            <option>Complete</option>
+          </select>
+        </div>
+
+        <div class="card">
+          <h3>Goal 3</h3>
+          <h4>The goal stated clearly:</h4>
+          <textarea class="input-field" data-save-key="1yr-g3-goal" placeholder="Write a specific, measurable statement..." style="min-height: 80px;"></textarea>
+
+          <h4>Why this matters:</h4>
+          <textarea class="input-field" data-save-key="1yr-g3-why" placeholder="Why is this important?"></textarea>
+
+          <h4>Success looks like:</h4>
+          <textarea class="input-field" data-save-key="1yr-g3-success" placeholder="- Specific milestone&#10;- Specific milestone"></textarea>
+
+          <h4>Current status:</h4>
+          <select class="input-field" data-save-key="1yr-g3-status">
+            <option>Not Started</option>
+            <option>In Progress</option>
+            <option>On Track</option>
+            <option>Behind</option>
+            <option>At Risk</option>
+            <option>Complete</option>
+          </select>
+        </div>
+
+        <div class="card">
+          <h3>Goal 4 (Optional)</h3>
+          <h4>The goal stated clearly:</h4>
+          <textarea class="input-field" data-save-key="1yr-g4-goal" placeholder="Write a specific, measurable statement..." style="min-height: 80px;"></textarea>
+
+          <h4>Why this matters:</h4>
+          <textarea class="input-field" data-save-key="1yr-g4-why" placeholder="Why is this important?"></textarea>
+
+          <h4>Current status:</h4>
+          <select class="input-field" data-save-key="1yr-g4-status">
+            <option>Not Started</option>
+            <option>In Progress</option>
+            <option>On Track</option>
+            <option>Behind</option>
+            <option>At Risk</option>
+            <option>Complete</option>
+          </select>
+        </div>
+
+        <div class="card">
+          <h3>Goal 5 (Optional)</h3>
+          <h4>The goal stated clearly:</h4>
+          <textarea class="input-field" data-save-key="1yr-g5-goal" placeholder="Write a specific, measurable statement..." style="min-height: 80px;"></textarea>
+
+          <h4>Why this matters:</h4>
+          <textarea class="input-field" data-save-key="1yr-g5-why" placeholder="Why is this important?"></textarea>
+
+          <h4>Current status:</h4>
+          <select class="input-field" data-save-key="1yr-g5-status">
+            <option>Not Started</option>
+            <option>In Progress</option>
+            <option>On Track</option>
+            <option>Behind</option>
+            <option>At Risk</option>
+            <option>Complete</option>
+          </select>
+        </div>
+
+        <hr>
+
+        <h2>Annual Themes</h2>
+        <p>Beyond specific goals, what themes or qualities do you want to cultivate?</p>
+        <textarea class="input-field" data-save-key="1yr-themes" placeholder="1. Theme:&#10;2. Theme:&#10;3. Theme:" style="min-height: 120px;"></textarea>
+
+        <hr>
+
+        <h2>What I'm Saying No To</h2>
+        <p>To achieve these goals, what must you decline, deprioritize, or release?</p>
+        <textarea class="input-field" data-save-key="1yr-no" placeholder="1. &#10;2. &#10;3. " style="min-height: 100px;"></textarea>
+
+        <hr>
+
+        <h2>The Regret Minimization Test</h2>
+        <p>Imagine yourself at 80 years old, looking back. Will you regret NOT pursuing these goals?</p>
+        <p>If yes, proceed. If no, reconsider whether they're truly your goals.</p>
+
+        <hr>
+
+        <p class="page-meta">Created: <input type="text" class="input-field" data-save-key="1yr-created" placeholder="Date..." style="display: inline; width: 150px; margin: 0;"> | Last updated: <input type="text" class="input-field" data-save-key="1yr-updated" placeholder="Date..." style="display: inline; width: 150px; margin: 0;"></p>
+      </div>
+    </main>
+  </div>
+
+  <button class="back-to-top" aria-label="Back to top">&#8593;</button>
+  <script src="../../js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      updateGoalProgress();
+
+      // Update progress when status changes
+      document.querySelectorAll('select[data-save-key$="-status"]').forEach(select => {
+        select.addEventListener('change', updateGoalProgress);
+      });
+    });
+
+    function updateGoalProgress() {
+      const statusKeys = ['1yr-g1-status', '1yr-g2-status', '1yr-g3-status', '1yr-g4-status', '1yr-g5-status'];
+      let complete = 0;
+      let onTrack = 0;
+      let atRisk = 0;
+      let total = 0;
+
+      statusKeys.forEach(key => {
+        const val = localStorage.getItem('ceo-os-' + key);
+        const goalKey = key.replace('-status', '-goal');
+        const hasGoal = localStorage.getItem('ceo-os-' + goalKey);
+
+        // Only count goals that have been defined
+        if (hasGoal && hasGoal.trim().length > 5) {
+          total++;
+
+          if (val === 'Complete') {
+            complete++;
+          } else if (val === 'On Track' || val === 'In Progress') {
+            onTrack++;
+          } else if (val === 'At Risk' || val === 'Behind') {
+            atRisk++;
+          }
+        }
+      });
+
+      document.getElementById('goalsCompleteCount').textContent = `${complete}/${total || 5}`;
+      document.getElementById('goalsOnTrackCount').textContent = onTrack;
+      document.getElementById('goalsAtRiskCount').textContent = atRisk;
+
+      // Update progress bar (complete goals)
+      const percentage = total > 0 ? (complete / total) * 100 : 0;
+      document.getElementById('progressFill').style.width = `${percentage}%`;
+    }
+  </script>
+</body>
+</html>
