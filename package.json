@@ -1,0 +1,17 @@
+{
+  "name": "ceo-personal-os",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CEO Personal OS - A private productivity system for leaders",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static site - no build required'",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "@vercel/postgres": "^0.10.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

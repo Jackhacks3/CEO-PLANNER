@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Access — CEO Personal OS</title>
+  <meta name="description" content="Enter your access code to unlock CEO Personal OS">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .access-container {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      background: linear-gradient(135deg, #fafafa 0%, #f0f0f0 100%);
+    }
+
+    .access-card {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+      padding: 3rem;
+      max-width: 440px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .access-logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-bottom: 0.5rem;
+    }
+
+    .access-tagline {
+      color: #666;
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+    }
+
+    .access-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: #1a1a1a;
+    }
+
+    .access-subtitle {
+      color: #666;
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+    }
+
+    .code-input-group {
+      display: flex;
+      gap: 0.5rem;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .code-input {
+      width: 70px;
+      height: 56px;
+      text-align: center;
+      font-size: 1.1rem;
+      font-weight: 600;
+      font-family: 'SF Mono', Monaco, monospace;
+      border: 2px solid #e5e5e5;
+      border-radius: 8px;
+      text-transform: uppercase;
+      transition: all 0.2s;
+    }
+
+    .code-input:focus {
+      outline: none;
+      border-color: #1a1a1a;
+      box-shadow: 0 0 0 3px rgba(26, 26, 26, 0.1);
+    }
+
+    .code-input.error {
+      border-color: #dc3545;
+      animation: shake 0.4s;
+    }
+
+    .code-input.success {
+      border-color: #28a745;
+    }
+
+    .code-separator {
+      display: flex;
+      align-items: center;
+      color: #ccc;
+      font-weight: 600;
+    }
+
+    .access-btn {
+      width: 100%;
+      padding: 1rem 2rem;
+      font-size: 1rem;
+      font-weight: 600;
+      color: white;
+      background: #1a1a1a;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .access-btn:hover:not(:disabled) {
+      background: #333;
+      transform: translateY(-1px);
+    }
+
+    .access-btn:disabled {
+      background: #ccc;
+      cursor: not-allowed;
+    }
+
+    .access-btn.loading {
+      position: relative;
+      color: transparent;
+    }
+
+    .access-btn.loading::after {
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      border: 2px solid white;
+      border-top-color: transparent;
+      border-radius: 50%;
+      left: 50%;
+      top: 50%;
+      margin-left: -10px;
+      margin-top: -10px;
+      animation: spin 0.8s linear infinite;
+    }
+
+    .error-message {
+      color: #dc3545;
+      font-size: 0.9rem;
+      margin-top: 1rem;
+      display: none;
+    }
+
+    .error-message.visible {
+      display: block;
+    }
+
+    .rate-limit-message {
+      background: #fff3cd;
+      border: 1px solid #ffc107;
+      color: #856404;
+      padding: 1rem;
+      border-radius: 8px;
+      margin-top: 1rem;
+      display: none;
+    }
+
+    .rate-limit-message.visible {
+      display: block;
+    }
+
+    .help-link {
+      margin-top: 2rem;
+      font-size: 0.85rem;
+      color: #666;
+    }
+
+    .help-link a {
+      color: #1a1a1a;
+      text-decoration: underline;
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-5px); }
+      75% { transform: translateX(5px); }
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    @media (max-width: 480px) {
+      .access-card {
+        padding: 2rem 1.5rem;
+      }
+
+      .code-input {
+        width: 56px;
+        height: 48px;
+        font-size: 1rem;
+      }
+
+      .code-input-group {
+        gap: 0.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="access-container">
+    <div class="access-card">
+      <div class="access-logo">CEO Personal OS</div>
+      <div class="access-tagline">Clarity, not complexity</div>
+
+      <h1 class="access-title">Enter Your Access Code</h1>
+      <p class="access-subtitle">Check your email for the code sent after purchase</p>
+
+      <form id="accessForm">
+        <div class="code-input-group">
+          <input type="text" class="code-input" maxlength="4" placeholder="CEO" value="CEO" readonly style="background: #f5f5f5; color: #999;">
+          <span class="code-separator">-</span>
+          <input type="text" class="code-input" maxlength="4" placeholder="XXXX" data-index="0" autocomplete="off">
+          <span class="code-separator">-</span>
+          <input type="text" class="code-input" maxlength="4" placeholder="XXXX" data-index="1" autocomplete="off">
+          <span class="code-separator">-</span>
+          <input type="text" class="code-input" maxlength="4" placeholder="XXXX" data-index="2" autocomplete="off">
+          <span class="code-separator">-</span>
+          <input type="text" class="code-input" maxlength="4" placeholder="XXXX" data-index="3" autocomplete="off">
+        </div>
+
+        <button type="submit" class="access-btn" id="submitBtn">Unlock Access</button>
+
+        <p class="error-message" id="errorMessage"></p>
+
+        <div class="rate-limit-message" id="rateLimitMessage">
+          <strong>Too many attempts.</strong><br>
+          Please wait before trying again.
+        </div>
+      </form>
+
+      <div class="help-link">
+        <p>Lost your code? <a href="mailto:support@yourdomain.com">Contact support</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      // Check if already authenticated
+      const sessionToken = localStorage.getItem('ceo_os_session');
+      if (sessionToken) {
+        // Verify session is still valid
+        verifySession(sessionToken);
+      }
+
+      const form = document.getElementById('accessForm');
+      const inputs = document.querySelectorAll('.code-input[data-index]');
+      const submitBtn = document.getElementById('submitBtn');
+      const errorMessage = document.getElementById('errorMessage');
+      const rateLimitMessage = document.getElementById('rateLimitMessage');
+
+      // Auto-focus first input
+      inputs[0].focus();
+
+      // Handle input navigation
+      inputs.forEach((input, index) => {
+        input.addEventListener('input', (e) => {
+          const value = e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, '');
+          e.target.value = value;
+
+          // Move to next input when filled
+          if (value.length === 4 && index < inputs.length - 1) {
+            inputs[index + 1].focus();
+          }
+
+          // Clear error state
+          input.classList.remove('error');
+          errorMessage.classList.remove('visible');
+        });
+
+        input.addEventListener('keydown', (e) => {
+          // Handle backspace - move to previous input if empty
+          if (e.key === 'Backspace' && e.target.value === '' && index > 0) {
+            inputs[index - 1].focus();
+          }
+
+          // Handle paste
+          if (e.key === 'v' && (e.ctrlKey || e.metaKey)) {
+            e.preventDefault();
+            navigator.clipboard.readText().then(text => {
+              handlePaste(text);
+            });
+          }
+        });
+
+        input.addEventListener('paste', (e) => {
+          e.preventDefault();
+          const text = e.clipboardData.getData('text');
+          handlePaste(text);
+        });
+      });
+
+      function handlePaste(text) {
+        // Clean and parse pasted code
+        const cleaned = text.toUpperCase().replace(/[^A-Z0-9]/g, '');
+
+        // Remove 'CEO' prefix if present
+        let code = cleaned;
+        if (code.startsWith('CEO')) {
+          code = code.substring(3);
+        }
+
+        // Fill inputs
+        for (let i = 0; i < inputs.length; i++) {
+          inputs[i].value = code.substring(i * 4, (i + 1) * 4);
+        }
+
+        // Focus last non-empty input or first empty one
+        for (let i = inputs.length - 1; i >= 0; i--) {
+          if (inputs[i].value.length === 4) {
+            if (i < inputs.length - 1) {
+              inputs[i + 1].focus();
+            } else {
+              inputs[i].focus();
+            }
+            break;
+          }
+        }
+      }
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        // Build full code
+        const codeParts = Array.from(inputs).map(i => i.value.toUpperCase());
+
+        // Validate all parts are filled
+        if (codeParts.some(p => p.length !== 4)) {
+          showError('Please enter the complete access code');
+          inputs.forEach(i => {
+            if (i.value.length !== 4) i.classList.add('error');
+          });
+          return;
+        }
+
+        const fullCode = 'CEO-' + codeParts.join('-');
+
+        // Submit
+        submitBtn.classList.add('loading');
+        submitBtn.disabled = true;
+
+        try {
+          const response = await fetch('/api/validate-code', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ code: fullCode })
+          });
+
+          const data = await response.json();
+
+          if (response.ok && data.success) {
+            // Store session
+            localStorage.setItem('ceo_os_session', data.sessionToken);
+            localStorage.setItem('ceo_os_expires', data.expiresAt);
+
+            // Success animation
+            inputs.forEach(i => i.classList.add('success'));
+
+            // Redirect
+            setTimeout(() => {
+              window.location.href = 'index.html';
+            }, 500);
+          } else if (response.status === 429) {
+            // Rate limited
+            rateLimitMessage.classList.add('visible');
+            errorMessage.classList.remove('visible');
+          } else {
+            // Invalid code
+            showError(data.error || 'Invalid access code');
+            inputs.forEach(i => i.classList.add('error'));
+
+            if (data.remaining !== undefined) {
+              showError(`Invalid access code. ${data.remaining} attempts remaining.`);
+            }
+          }
+        } catch (error) {
+          showError('Connection error. Please try again.');
+        } finally {
+          submitBtn.classList.remove('loading');
+          submitBtn.disabled = false;
+        }
+      });
+
+      function showError(message) {
+        errorMessage.textContent = message;
+        errorMessage.classList.add('visible');
+        rateLimitMessage.classList.remove('visible');
+      }
+
+      async function verifySession(token) {
+        try {
+          const response = await fetch('/api/verify-session', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ sessionToken: token })
+          });
+
+          const data = await response.json();
+          if (data.valid) {
+            window.location.href = 'index.html';
+          } else {
+            // Clear invalid session
+            localStorage.removeItem('ceo_os_session');
+            localStorage.removeItem('ceo_os_expires');
+          }
+        } catch (error) {
+          // Keep on access page if verification fails
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
